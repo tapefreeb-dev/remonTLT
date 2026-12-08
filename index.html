@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Выездной ремонт компьютеров и телевизоров</title>
+  <style>
+    :root {
+      --bg: #f6f8fb;
+      --card: #ffffff;
+      --text: #18202c;
+      --muted: #5a677a;
+      --accent: #1d63ed;
+      --accent-hover: #144bc0;
+      --border: #e3e8f0;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.5;
+    }
+
+    .container {
+      max-width: 1040px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    header {
+      background: var(--card);
+      border-bottom: 1px solid var(--border);
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
+
+    .nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 68px;
+      gap: 16px;
+    }
+
+    .logo {
+      font-weight: 700;
+      font-size: 1.1rem;
+      color: var(--text);
+      text-decoration: none;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 20px;
+      list-style: none;
+    }
+
+    .nav-links a {
+      text-decoration: none;
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+
+    .nav-links a:hover {
+      color: var(--accent);
+    }
+
+    .btn {
+      display: inline-block;
+      background: var(--accent);
+      color: #fff;
+      border: none;
+      border-radius: 8px;
+      padding: 12px 20px;
+      font-size: 0.95rem;
+      font-weight: 600;
+      text-decoration: none;
+      cursor: pointer;
+    }
+
+    .btn:hover {
+      background: var(--accent-hover);
+    }
+
+    .hero {
+      padding: 56px 0;
+      display: grid;
+      grid-template-columns: 1.2fr 0.8fr;
+      gap: 32px;
+      align-items: center;
+    }
+
+    .hero h1 {
+      font-size: 2.2rem;
+      line-height: 1.2;
+      margin-bottom: 14px;
+    }
+
+    .hero p {
+      color: var(--muted);
+      font-size: 1.05rem;
+      margin-bottom: 24px;
+    }
+
+    .badge-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 24px;
+    }
+
+    .badge {
+      background: #e9f0fe;
+      color: var(--accent);
+      padding: 6px 12px;
+      border-radius: 999px;
+      font-size: 0.85rem;
+      font-weight: 600;
+    }
+
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 24px;
+    }
+
+    section {
+      padding: 44px 0;
+    }
+
+    h2 {
+      font-size: 1.6rem;
+      margin-bottom: 20px;
+    }
+
+    .grid-2 {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 20px;
+    }
+
+    .service-item {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      padding: 12px 0;
+      border-bottom: 1px solid var(--border);
+      gap: 12px;
+    }
+
+    .service-item:last-child {
+      border-bottom: none;
+    }
+
+    .price {
+      font-weight: 700;
+      color: var(--accent);
+      white-space: nowrap;
+    }
+
+    form {
+      display: grid;
+      gap: 14px;
+    }
+
+    input, select, textarea {
+      width: 100%;
+      padding: 11px 14px;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      font-size: 0.95rem;
+      font-family: inherit;
+    }
+
+    .status {
+      font-size: 0.9rem;
+      color: #157347;
+      min-height: 20px;
+    }
+
+    footer {
+      background: var(--card);
+      border-top: 1px solid var(--border);
+      padding: 24px 0;
+      margin-top: 40px;
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+
+    @media (max-width: 768px) {
+      .hero, .grid-2 {
+        grid-template-columns: 1fr;
+      }
+      .nav-links {
+        display: none;
+      }
+      .hero h1 {
+        font-size: 1.75rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <a class="logo" href="#">МастерВыезд</a>
+      <ul class="nav-links">
+        <li><a href="#services">Услуги и цены</a></li>
+        <li><a href="#how">Как работаем</a></li>
+        <li><a href="#order">Вызвать мастера</a></li>
+      </ul>
+      <a class="btn" href="#order">Вызвать мастера</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero container">
+      <div>
+        <div class="badge-list">
+          <span class="badge">Выезд за 60 минут</span>
+          <span class="badge">Диагностика при ремонте 0 ₽</span>
+          <span class="badge">Гарантия до 1 года</span>
+        </div>
+        <h1>Ремонт компьютеров и телевизоров на дому</h1>
+        <p>
+          Починим ПК, ноутбук или Smart TV прямо у вас дома — без отключения от сети
+          и перевозки тяжелой техники в мастерскую.
+        </p>
+        <a class="btn" href="#order">Оставить заявку</a>
+      </div>
+
+      <div class="card" id="order">
+        <h3 style="margin-bottom: 12px;">Быстрый вызов мастера</h3>
+        <form id="callForm">
+          <input type="text" name="name" placeholder="Ваше имя" required />
+          <input type="tel" name="phone" placeholder="+7 (999) 000-00-00" required />
+          <select name="device">
+            <option value="Компьютер / ноутбук">Компьютер / ноутбук</option>
+            <option value="Телевизор / Smart TV">Телевизор / Smart TV</option>
+            <option value="Wi-Fi / сеть">Настройка Wi-Fi / сети</option>
+          </select>
+          <textarea name="problem" rows="3" placeholder="Кратко опишите поломку и адрес"></textarea>
+          <button class="btn" type="submit">Заказать выезд</button>
+          <div class="status" id="formStatus"></div>
+        </form>
+      </div>
+    </section>
+
+    <section id="services" class="container">
+      <h2>Услуги и ориентировочные цены</h2>
+      <div class="grid-2">
+        <div class="card">
+          <h3 style="margin-bottom: 8px;">Компьютеры и ноутбуки</h3>
+          <div class="service-item">
+            <span>Установка ОС и драйверов</span>
+            <span class="price">от 900 ₽</span>
+          </div>
+          <div class="service-item">
+            <span>Чистка от пыли и замена термопасты</span>
+            <span class="price">от 1 200 ₽</span>
+          </div>
+          <div class="service-item">
+            <span>Апгрейд (SSD, ОЗУ) и перенос данных</span>
+            <span class="price">от 1 000 ₽</span>
+          </div>
+          <div class="service-item">
+            <span>Удаление вирусов и настройка Wi-Fi</span>
+            <span class="price">от 800 ₽</span>
+          </div>
+        </div>
+
+        <div class="card">
+          <h3 style="margin-bottom: 8px;">Телевизоры</h3>
+          <div class="service-item">
+            <span>Настройка Smart TV, каналов и приложений</span>
+            <span class="price">от 700 ₽</span>
+          </div>
+          <div class="service-item">
+            <span>Ремонт блоков питания и плат</span>
+            <span class="price">от 1 500 ₽</span>
+          </div>
+          <div class="service-item">
+            <span>Замена подсветки матрицы</span>
+            <span class="price">от 2 500 ₽</span>
+          </div>
+          <div class="service-item">
+            <span>Монтаж ТВ на кронштейн</span>
+            <span class="price">от 1 000 ₽</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="how" class="container">
+      <h2>Как проходит выезд</h2>
+      <div class="grid-2">
+        <div class="card">
+          <strong>1. Звонок или заявка</strong>
+          <p style="color: var(--muted); margin-top: 6px;">
+            Уточняем модель техники, симптомы и удобное время приезда.
+          </p>
+        </div>
+        <div class="card">
+          <strong>2. Диагностика и смета</strong>
+          <p style="color: var(--muted); margin-top: 6px;">
+            Мастер приезжает с нужными деталями и озвучивает точную цену до начала работ.
+          </p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      Телефон для связи: <a href="tel:+79990000000">+7 (999) 000-00-00</a> · Ежедневно с 08:00 до 22:00
+    </div>
+  </footer>
+
+  <script>
+    const form = document.getElementById("callForm");
+    const statusEl = document.getElementById("formStatus");
+
+    form.addEventListener("submit", (e) => {
+      e.preventDefault();
+      const data = new FormData(form);
+      const name = data.get("name");
+      const phone = data.get("phone");
+      statusEl.textContent = `Заявка принята! Перезвоним ${name} по номеру ${phone} в течение 10 минут.`;
+      form.reset();
+    });
+  </script>
+</body>
+</html>

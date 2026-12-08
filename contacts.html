@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Контакты и вызов мастера — МастерВыезд</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <a class="logo" href="index.html">МастерВыезд</a>
+      <ul class="nav-links">
+        <li><a href="index.html">Главная</a></li>
+        <li><a href="services.html">Услуги и цены</a></li>
+        <li><a href="contacts.html">Контакты и вызов</a></li>
+      </ul>
+      <a class="btn" href="contacts.html">Вызвать мастера</a>
+    </div>
+  </header>
+
+  <main class="container">
+    <section>
+      <h1 class="page-title">Вызвать мастера на дом</h1>
+      <p class="subtitle">Оставьте заявку онлайн или позвоните — дежурный инженер свяжется с вами в течение 10 минут.</p>
+
+      <div class="grid-2">
+        <div class="card">
+          <h2 style="margin-bottom: 14px;">Форма заявки</h2>
+          <form class="js-order-form">
+            <input type="text" name="name" placeholder="Ваше имя" required />
+            <input type="tel" name="phone" placeholder="+7 (999) 000-00-00" required />
+            <select name="device">
+              <option value="Стационарный ПК">Стационарный компьютер</option>
+              <option value="Ноутбук">Ноутбук</option>
+              <option value="Телевизор / Smart TV">Телевизор / Smart TV</option>
+              <option value="Настройка сети / Wi-Fi">Настройка сети / Wi-Fi</option>
+            </select>
+            <input type="text" name="address" placeholder="Район или улица (необязательно)" />
+            <textarea name="problem" rows="4" placeholder="Опишите неисправность и модель техники"></textarea>
+            <button class="btn" type="submit">Отправить заявку</button>
+            <div class="status"></div>
+          </form>
+        </div>
+
+        <div class="card">
+          <h2 style="margin-bottom: 14px;">Контактная информация</h2>
+          <div class="service-item">
+            <span>Телефон диспетчерской</span>
+            <strong><a href="tel:+79990000000">+7 (999) 000-00-00</a></strong>
+          </div>
+          <div class="service-item">
+            <span>Режим работы</span>
+            <strong>Ежедневно, 08:00 – 22:00</strong>
+          </div>
+          <div class="service-item">
+            <span>Зона выезда</span>
+            <strong>Все районы города и пригород</strong>
+          </div>
+          <div class="service-item">
+            <span>Среднее время приезда</span>
+            <strong>45–60 минут</strong>
+          </div>
+          <p style="color: var(--muted); margin-top: 16px; font-size: 0.92rem;">
+            Оплата производится только после проверки работоспособности техники. Принимаем наличные и перевод на карту.
+          </p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <span>© 2026 МастерВыезд — Ремонт техники на дому</span>
+      <span>Тел.: <a href="tel:+79990000000">+7 (999) 000-00-00</a> · 08:00–22:00</span>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
